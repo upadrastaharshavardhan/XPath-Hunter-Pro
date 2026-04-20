@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>XPath Hunter Pro</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    width: 480px;
+    min-height: 460px;
+    background: #0F1117;
+    color: #E8EAF6;
+    font-family: 'Consolas', 'Courier New', monospace;
+    font-size: 12px;
+  }
+
+  /* Header */
+  header {
+    background: #1A1D2E;
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #252840;
+  }
+  .logo { color: #FF5722; font-size: 15px; font-weight: bold; letter-spacing: 0.04em; }
+  .count-badge {
+    background: #FF5722;
+    color: #fff;
+    border-radius: 12px;
+    padding: 2px 9px;
+    font-size: 11px;
+    min-width: 30px;
+    text-align: center;
+  }
+
+  /* Toggle button */
+  .toggle-wrap { padding: 12px 16px; border-bottom: 1px solid #1A1D2E; }
+  .toggle-btn {
+    width: 100%;
+    padding: 9px 0;
+    border: none;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+    letter-spacing: 0.04em;
+  }
+  .toggle-btn.inactive { background: #FF5722; color: #fff; }
+  .toggle-btn.inactive:hover { background: #E64A19; }
+  .toggle-btn.active { background: #4CAF50; color: #fff; }
+  .toggle-btn.active:hover { background: #388E3C; }
+
+  /* Elements list */
+  .list-header {
+    padding: 8px 16px 4px;
+    color: #7986CB;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+  }
+  #elementsList {
+    max-height: 220px;
+    overflow-y: auto;
+    margin: 0 8px;
+    border-radius: 4px;
+  }
+  #elementsList::-webkit-scrollbar { width: 4px; }
+  #elementsList::-webkit-scrollbar-track { background: #1A1D2E; }
+  #elementsList::-webkit-scrollbar-thumb { background: #303560; }
+
+  .el-card {
+    background: #1A1D2E;
+    border-left: 3px solid #FF5722;
+    padding: 8px 10px;
+    margin-bottom: 4px;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .el-card:hover { background: #252840; }
+  .el-card.selected { border-left-color: #4CAF50; background: #1E2E1E; }
+  .el-tag { color: #FF5722; font-weight: bold; }
+  .el-id  { color: #2196F3; }
+  .el-text { color: #9E9E9E; font-size: 11px; margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+  /* Detail pane */
+  #detailPane {
+    background: #0D1020;
+    margin: 8px 8px 0;
+    border-radius: 4px;
+    padding: 10px;
+    display: none;
+  }
+  .detail-row { display: flex; align-items: flex-start; margin-bottom: 5px; gap: 8px; }
+  .detail-label { color: #7986CB; width: 50px; flex-shrink: 0; font-size: 10px; padding-top: 2px; }
+  .detail-val {
+    flex: 1;
+    color: #4CAF50;
+    word-break: break-all;
+    font-size: 11px;
+    background: transparent;
+    border: none;
+    outline: none;
+    font-family: inherit;
+    cursor: text;
+    user-select: all;
+    line-height: 1.4;
+  }
+  .copy-btn {
+    background: #252840;
+    border: none;
+    color: #7986CB;
+    cursor: pointer;
+    border-radius: 3px;
+    padding: 2px 5px;
+    font-size: 10px;
+    flex-shrink: 0;
+  }
+  .copy-btn:hover { color: #FF5722; }
+
+  /* Footer buttons */
+  footer {
+    padding: 10px 16px;
+    display: flex;
+    gap: 8px;
+    border-top: 1px solid #1A1D2E;
+    margin-top: 8px;
+  }
+  .foot-btn {
+    flex: 1;
+    padding: 7px 0;
+    border: none;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .foot-btn.csv { background: #1565C0; color: #fff; }
+  .foot-btn.csv:hover { background: #0D47A1; }
+  .foot-btn.txt { background: #00695C; color: #fff; }
+  .foot-btn.txt:hover { background: #004D40; }
+  .foot-btn.clr { background: #B71C1C; color: #fff; }
+  .foot-btn.clr:hover { background: #7F0000; }
+
+  .empty-msg { color: #303560; text-align: center; padding: 24px; font-size: 11px; }
+</style>
+</head>
+<body>
+
+<header>
+  <span class="logo">⚡ XPath Hunter Pro</span>
+  <span class="count-badge" id="countBadge">0</span>
+</header>
+
+<div class="toggle-wrap">
+  <button class="toggle-btn inactive" id="toggleBtn" onclick="toggleCapture()">
+    ▶ Activate Capture Mode
+  </button>
+</div>
+
+<div class="list-header">Captured Elements</div>
+<div id="elementsList">
+  <div class="empty-msg" id="emptyMsg">Click "Activate" then click page elements to capture their XPath</div>
+</div>
+
+<div id="detailPane">
+  <div class="detail-row">
+    <span class="detail-label">XPath</span>
+    <input class="detail-val" id="d_xpath" readonly>
+    <button class="copy-btn" onclick="copyField('d_xpath')">⎘</button>
+  </div>
+  <div class="detail-row">
+    <span class="detail-label">CSS</span>
+    <input class="detail-val" id="d_css" readonly>
+    <button class="copy-btn" onclick="copyField('d_css')">⎘</button>
+  </div>
+  <div class="detail-row">
+    <span class="detail-label">Tag</span>
+    <input class="detail-val" id="d_tag" readonly>
+  </div>
+  <div class="detail-row">
+    <span class="detail-label">ID</span>
+    <input class="detail-val" id="d_id" readonly>
+  </div>
+  <div class="detail-row">
+    <span class="detail-label">Text</span>
+    <input class="detail-val" id="d_text" readonly>
+  </div>
+</div>
+
+<footer>
+  <button class="foot-btn csv" onclick="exportCSV()">↓ CSV</button>
+  <button class="foot-btn txt" onclick="exportTXT()">↓ TXT</button>
+  <button class="foot-btn clr" onclick="clearAll()">🗑 Clear</button>
+</footer>
+
+<script src="popup.js"></script>
+</body>
+</html>

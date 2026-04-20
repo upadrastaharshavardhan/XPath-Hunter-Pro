@@ -1,0 +1,240 @@
+XPath Hunter Pro — Export
+Generated : 2026-04-20T14:12:04.975241
+URL       : https://www.cvfshp.openreach.co.uk/SHP/#/login
+======================================================================
+
+[1] <app-login>
+  ID       : 
+  Classes  : 
+  Text     : User name can not be empty	
+
+
+	
+	
+
+Login
+  XPath    : /body/app-root/app-login
+  CSS      : body > app-root > app-login
+  XPath (primary     ): /body/app-root/app-login
+  XPath (relative    ): //body/app-root/app-login
+  Captured : 2026-04-20T08:40:10.942Z
+----------------------------------------------------------------------
+[2] <input>
+  ID       : 
+  Classes  : form-control rcorners3 ng-pristine ng-invalid ng-touched
+  Text     : 
+  XPath    : //input[@placeholder="    User Id"]
+  CSS      : body > app-root > app-login > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div > form > table > tr:nth-of-type(1) > td:nth-of-type(2) > input
+  XPath (primary     ): //input[@placeholder="    User Id"]
+  XPath (attribute_based): //input[@placeholder="    User Id"]
+  XPath (relative    ): //input[@placeholder="    User Id"]
+  Captured : 2026-04-20T08:40:12.229Z
+----------------------------------------------------------------------
+[3] <input>
+  ID       : 
+  Classes  : form-control rcorners3 ng-untouched ng-pristine ng-invalid
+  Text     : 
+  XPath    : //input[@placeholder="    Password"]
+  CSS      : body > app-root > app-login > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div > form > table > tr:nth-of-type(2) > td:nth-of-type(2) > input
+  XPath (primary     ): //input[@placeholder="    Password"]
+  XPath (attribute_based): //input[@placeholder="    Password"]
+  XPath (relative    ): //input[@placeholder="    Password"]
+  Captured : 2026-04-20T08:40:18.549Z
+----------------------------------------------------------------------
+[4] <button>
+  ID       : 
+  Classes  : btn
+  Text     : Login
+  XPath    : /body/app-root/app-login/div[1]/div[2]/div/div/div/form/table/tr[3]/td/button
+  CSS      : body > app-root > app-login > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div > form > table > tr:nth-of-type(3) > td > button
+  XPath (primary     ): /body/app-root/app-login/div[1]/div[2]/div/div/div/form/table/tr[3]/td/button
+  XPath (relative    ): //body/app-root/app-login/div[1]/div[2]/div/div/div/form/table/tr[3]/td/button
+  Captured : 2026-04-20T08:40:23.893Z
+----------------------------------------------------------------------
+[5] <select>
+  ID       : 
+  Classes  : rcorners3 custom-select ng-untouched ng-pristine ng-valid
+  Text     : 12345678Y - Cable and Wireless test
+210050688 - Cable and Wireless UK
+220018969 
+  XPath    : //select[@title="227050994 - Cable and Wireless"]
+  CSS      : body > app-root > app-cpsubmission > div > div:nth-of-type(1) > div:nth-of-type(2) > div > table > tr:nth-of-type(1) > td:nth-of-type(2) > select
+  XPath (primary     ): //select[@title="227050994 - Cable and Wireless"]
+  XPath (attribute_based): //select[@title="227050994 - Cable and Wireless"]
+  XPath (relative    ): //select[@title="227050994 - Cable and Wireless"]
+  Captured : 2026-04-20T08:40:51.933Z
+----------------------------------------------------------------------
+[6] <select>
+  ID       : 
+  Classes  : rcorners3 custom-select ng-untouched ng-pristine ng-valid
+  Text     : 12345678Y - Cable and Wireless test
+210050688 - Cable and Wireless UK
+220018969 
+  XPath    : //select[@title="227050994 - Cable and Wireless"]
+  CSS      : body > app-root > app-cpsubmission > div > div:nth-of-type(1) > div:nth-of-type(2) > div > table > tr:nth-of-type(1) > td:nth-of-type(2) > select
+  XPath (primary     ): //select[@title="227050994 - Cable and Wireless"]
+  XPath (attribute_based): //select[@title="227050994 - Cable and Wireless"]
+  XPath (relative    ): //select[@title="227050994 - Cable and Wireless"]
+  Captured : 2026-04-20T08:40:53.358Z
+----------------------------------------------------------------------
+[7] <select>
+  ID       : 
+  Classes  : rcorners3 custom-select ng-untouched ng-pristine ng-valid
+  Text     : Select Journey
+DS
+L2C
+T2R
+  XPath    : /body/app-root/app-cpsubmission/div/div[1]/div[2]/div/table/tr[1]/td[6]/select
+  CSS      : body > app-root > app-cpsubmission > div > div:nth-of-type(1) > div:nth-of-type(2) > div > table > tr:nth-of-type(1) > td:nth-of-type(6) > select
+  XPath (primary     ): /body/app-root/app-cpsubmission/div/div[1]/div[2]/div/table/tr[1]/td[6]/select
+  XPath (relative    ): //body/app-root/app-cpsubmission/div/div[1]/div[2]/div/table/tr[1]/td[6]/select
+  Captured : 2026-04-20T08:40:54.925Z
+----------------------------------------------------------------------
+[8] <select>
+  ID       : 
+  Classes  : rcorners3 custom-select ng-untouched ng-valid ng-dirty
+  Text     : Select Journey
+DS
+L2C
+T2R
+  XPath    : //select[@title="DS"]
+  CSS      : body > app-root > app-cpsubmission > div > div:nth-of-type(1) > div:nth-of-type(2) > div > table > tr:nth-of-type(1) > td:nth-of-type(6) > select
+  XPath (primary     ): //select[@title="DS"]
+  XPath (attribute_based): //select[@title="DS"]
+  XPath (relative    ): //select[@title="DS"]
+  Captured : 2026-04-20T08:40:56.036Z
+----------------------------------------------------------------------
+[9] <select>
+  ID       : 
+  Classes  : rcorners3 custom-select ng-untouched ng-pristine ng-valid
+  Text     : Dialouge Services
+Address Matching
+Appointing
+CVF Configuration
+Case Management
+
+  XPath    : /body/app-root/app-cpsubmission/div/div[1]/div[2]/div/table/tr[3]/td[2]/select
+  CSS      : body > app-root > app-cpsubmission > div > div:nth-of-type(1) > div:nth-of-type(2) > div > table > tr:nth-of-type(3) > td:nth-of-type(2) > select
+  XPath (primary     ): /body/app-root/app-cpsubmission/div/div[1]/div[2]/div/table/tr[3]/td[2]/select
+  XPath (relative    ): //body/app-root/app-cpsubmission/div/div[1]/div[2]/div/table/tr[3]/td[2]/select
+  Captured : 2026-04-20T08:40:57.437Z
+----------------------------------------------------------------------
+[10] <select>
+  ID       : 
+  Classes  : rcorners3 custom-select ng-untouched ng-valid ng-dirty
+  Text     : Dialouge Services
+Address Matching
+Appointing
+CVF Configuration
+Case Management
+
+  XPath    : //select[@title="Address Matching"]
+  CSS      : body > app-root > app-cpsubmission > div > div:nth-of-type(1) > div:nth-of-type(2) > div > table > tr:nth-of-type(3) > td:nth-of-type(2) > select
+  XPath (primary     ): //select[@title="Address Matching"]
+  XPath (attribute_based): //select[@title="Address Matching"]
+  XPath (relative    ): //select[@title="Address Matching"]
+  Captured : 2026-04-20T08:40:59.313Z
+----------------------------------------------------------------------
+[11] <select>
+  ID       : 
+  Classes  : rcorners3 custom-select ng-untouched ng-pristine ng-valid
+  Text     : Select Event Type
+Create/Configure an Address
+  XPath    : //select[@class="rcorners3 custom-select ng-untouched ng-pristine ng-valid"]
+  CSS      : body > app-root > app-cpsubmission > div > div:nth-of-type(1) > div:nth-of-type(2) > div > table > tr:nth-of-type(5) > td:nth-of-type(2) > select
+  XPath (primary     ): //select[@class="rcorners3 custom-select ng-untouched ng-pristine ng-valid"]
+  XPath (attribute_based): //select[@class="rcorners3 custom-select ng-untouched ng-pristine ng-valid"]
+  XPath (relative    ): //select[@class="rcorners3 custom-select ng-untouched ng-pristine ng-valid"]
+  Captured : 2026-04-20T08:41:02.773Z
+----------------------------------------------------------------------
+[12] <select>
+  ID       : 
+  Classes  : rcorners3 custom-select ng-untouched ng-valid ng-dirty
+  Text     : Select Event Type
+Create/Configure an Address
+  XPath    : //select[@title="Create/Configure an Address"]
+  CSS      : body > app-root > app-cpsubmission > div > div:nth-of-type(1) > div:nth-of-type(2) > div > table > tr:nth-of-type(5) > td:nth-of-type(2) > select
+  XPath (primary     ): //select[@title="Create/Configure an Address"]
+  XPath (attribute_based): //select[@title="Create/Configure an Address"]
+  XPath (relative    ): //select[@title="Create/Configure an Address"]
+  Captured : 2026-04-20T08:41:03.635Z
+----------------------------------------------------------------------
+[13] <select>
+  ID       : 
+  Classes  : rcorners3 custom-select ng-untouched ng-pristine ng-invalid
+  Text     : Select Event
+Configure Address Attributes
+Configure Address Attributes V3
+Config
+  XPath    : //select[@class="rcorners3 custom-select ng-untouched ng-pristine ng-invalid"]
+  CSS      : body > app-root > app-cpsubmission > div > div:nth-of-type(1) > div:nth-of-type(2) > div > table > tr:nth-of-type(5) > td:nth-of-type(6) > select
+  XPath (primary     ): //select[@class="rcorners3 custom-select ng-untouched ng-pristine ng-invalid"]
+  XPath (attribute_based): //select[@class="rcorners3 custom-select ng-untouched ng-pristine ng-invalid"]
+  XPath (relative    ): //select[@class="rcorners3 custom-select ng-untouched ng-pristine ng-invalid"]
+  Captured : 2026-04-20T08:41:04.877Z
+----------------------------------------------------------------------
+[14] <select>
+  ID       : 
+  Classes  : rcorners3 custom-select ng-untouched ng-dirty ng-valid
+  Text     : Select Event
+Configure Address Attributes
+Configure Address Attributes V3
+Config
+  XPath    : //select[@title="Create an Address Key"]
+  CSS      : body > app-root > app-cpsubmission > div > div:nth-of-type(1) > div:nth-of-type(2) > div > table > tr:nth-of-type(5) > td:nth-of-type(6) > select
+  XPath (primary     ): //select[@title="Create an Address Key"]
+  XPath (attribute_based): //select[@title="Create an Address Key"]
+  XPath (relative    ): //select[@title="Create an Address Key"]
+  Captured : 2026-04-20T08:41:07.059Z
+----------------------------------------------------------------------
+[15] <input>
+  ID       : 
+  Classes  : rcorners3 ng-untouched ng-pristine ng-valid
+  Text     : 
+  XPath    : /body/app-root/app-cpsubmission/div/div[1]/div[3]/div/div/div/form/table/tr[5]/td[2]/input
+  CSS      : body > app-root > app-cpsubmission > div > div:nth-of-type(1) > div:nth-of-type(3) > div > div > div > form > table > tr:nth-of-type(5) > td:nth-of-type(2) > input
+  XPath (primary     ): /body/app-root/app-cpsubmission/div/div[1]/div[3]/div/div/div/form/table/tr[5]/td[2]/input
+  XPath (relative    ): //body/app-root/app-cpsubmission/div/div[1]/div[3]/div/div/div/form/table/tr[5]/td[2]/input
+  Captured : 2026-04-20T08:41:10.373Z
+----------------------------------------------------------------------
+[16] <input>
+  ID       : 
+  Classes  : rcorners3 ng-untouched ng-pristine ng-valid
+  Text     : 
+  XPath    : /body/app-root/app-cpsubmission/div/div[1]/div[3]/div/div/div/form/table/tr[6]/td[2]/input
+  CSS      : body > app-root > app-cpsubmission > div > div:nth-of-type(1) > div:nth-of-type(3) > div > div > div > form > table > tr:nth-of-type(6) > td:nth-of-type(2) > input
+  XPath (primary     ): /body/app-root/app-cpsubmission/div/div[1]/div[3]/div/div/div/form/table/tr[6]/td[2]/input
+  XPath (relative    ): //body/app-root/app-cpsubmission/div/div[1]/div[3]/div/div/div/form/table/tr[6]/td[2]/input
+  Captured : 2026-04-20T08:41:14.765Z
+----------------------------------------------------------------------
+[17] <input>
+  ID       : 
+  Classes  : rcorners3 ng-untouched ng-pristine ng-valid
+  Text     : 
+  XPath    : /body/app-root/app-cpsubmission/div/div[1]/div[3]/div/div/div/form/table/tr[9]/td[2]/input
+  CSS      : body > app-root > app-cpsubmission > div > div:nth-of-type(1) > div:nth-of-type(3) > div > div > div > form > table > tr:nth-of-type(9) > td:nth-of-type(2) > input
+  XPath (primary     ): /body/app-root/app-cpsubmission/div/div[1]/div[3]/div/div/div/form/table/tr[9]/td[2]/input
+  XPath (relative    ): //body/app-root/app-cpsubmission/div/div[1]/div[3]/div/div/div/form/table/tr[9]/td[2]/input
+  Captured : 2026-04-20T08:41:19.813Z
+----------------------------------------------------------------------
+[18] <input>
+  ID       : 
+  Classes  : rcorners3 ng-untouched ng-pristine ng-valid
+  Text     : 
+  XPath    : /body/app-root/app-cpsubmission/div/div[1]/div[3]/div/div/div/form/table/tr[11]/td[2]/input
+  CSS      : body > app-root > app-cpsubmission > div > div:nth-of-type(1) > div:nth-of-type(3) > div > div > div > form > table > tr:nth-of-type(11) > td:nth-of-type(2) > input
+  XPath (primary     ): /body/app-root/app-cpsubmission/div/div[1]/div[3]/div/div/div/form/table/tr[11]/td[2]/input
+  XPath (relative    ): //body/app-root/app-cpsubmission/div/div[1]/div[3]/div/div/div/form/table/tr[11]/td[2]/input
+  Captured : 2026-04-20T08:41:25.693Z
+----------------------------------------------------------------------
+[19] <button>
+  ID       : 
+  Classes  : btn btn-sm submit-button SubmitButton
+  Text     : Submit
+  XPath    : //button[@class="btn btn-sm submit-button SubmitButton"]
+  CSS      : body > app-root > app-cpsubmission > div > div:nth-of-type(1) > div:nth-of-type(3) > div > div > div > form > table > tr:nth-of-type(19) > td:nth-of-type(2) > button
+  XPath (primary     ): //button[@class="btn btn-sm submit-button SubmitButton"]
+  XPath (attribute_based): //button[@class="btn btn-sm submit-button SubmitButton"]
+  XPath (relative    ): //button[@class="btn btn-sm submit-button SubmitButton"]
+  Captured : 2026-04-20T08:41:34.375Z
+----------------------------------------------------------------------
